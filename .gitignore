@@ -1,0 +1,35 @@
+# 依赖与构建产物
+node_modules/
+.bun-cache/
+dist/
+client/dist/
+server/dist/
+.space-build/
+.space-build-cloudflare/
+.space-build-cvm/
+*.tsbuildinfo
+
+# 数据库与真实数据（切勿提交）
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+app.db*
+blobs/
+
+# 密钥与环境配置（切勿提交）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+*secret*
+
+# 审计与本地运行文件
+audits/
+.harness/
+.xmds-icon
+.DS_Store
+*.log

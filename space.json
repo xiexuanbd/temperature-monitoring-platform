@@ -1,0 +1,13 @@
+{
+  "description": "温度监管云平台：楼层温湿度监控，主机4G联网，Modbus TCP定时轮询读取，可配置测点报文位置大小端偏移量和报警阈值，分级页面弹窗报警，历史曲线与日志。",
+  "entry": "client/dist/index.html",
+  "name": "温度监管云平台",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "wen-du-jian-guan-yun-ping-tai",
+  "targets": [
+    "mobile",
+    "desktop",
+    "tv"
+  ]
+}
